@@ -1,0 +1,172 @@
+{
+  "best_model": "Logistic Regression",
+  "features": [
+    "age",
+    "sleep_hours_per_night",
+    "sleep_quality_1_to_5",
+    "screen_time_hours_per_day",
+    "physical_activity_hours_per_week",
+    "academic_stress_1_to_5",
+    "family_support_1_to_5",
+    "friend_support_1_to_5",
+    "anxiety_frequency",
+    "self_rated_mood_1_to_10"
+  ],
+  "class_labels": [
+    "Elevated",
+    "Higher",
+    "Lower"
+  ],
+  "dataset_rows": 2500,
+  "dataset_columns": 38,
+  "synthetic_data_notice": "Synthetic educational data only. This output is not clinically validated and is not a diagnosis.",
+  "models": {
+    "Logistic Regression": {
+      "accuracy": 0.6018181818181818,
+      "precision_macro": 0.5928183107796849,
+      "recall_macro": 0.6114655325181642,
+      "f1_macro": 0.5990151840530457,
+      "cv_f1_macro_mean": 0.5791433332408396,
+      "cv_f1_macro_std": 0.029092546297645776,
+      "classification_report": {
+        "Elevated": {
+          "precision": 0.48466257668711654,
+          "recall": 0.398989898989899,
+          "f1-score": 0.4376731301939058,
+          "support": 198.0
+        },
+        "Higher": {
+          "precision": 0.611764705882353,
+          "recall": 0.7272727272727273,
+          "f1-score": 0.6645367412140575,
+          "support": 143.0
+        },
+        "Lower": {
+          "precision": 0.6820276497695853,
+          "recall": 0.7081339712918661,
+          "f1-score": 0.6948356807511737,
+          "support": 209.0
+        },
+        "accuracy": 0.6018181818181818,
+        "macro avg": {
+          "precision": 0.5928183107796849,
+          "recall": 0.6114655325181642,
+          "f1-score": 0.5990151840530457,
+          "support": 550.0
+        },
+        "weighted avg": {
+          "precision": 0.5927078580492161,
+          "recall": 0.6018181818181818,
+          "f1-score": 0.5943794382709071,
+          "support": 550.0
+        }
+      }
+    },
+    "Decision Tree": {
+      "accuracy": 0.48,
+      "precision_macro": 0.4850449034980791,
+      "recall_macro": 0.49165064954538645,
+      "f1_macro": 0.4841343320129991,
+      "cv_f1_macro_mean": 0.47868886475839123,
+      "cv_f1_macro_std": 0.01793640167788863,
+      "classification_report": {
+        "Elevated": {
+          "precision": 0.3756345177664975,
+          "recall": 0.37373737373737376,
+          "f1-score": 0.37468354430379747,
+          "support": 198.0
+        },
+        "Higher": {
+          "precision": 0.48066298342541436,
+          "recall": 0.6083916083916084,
+          "f1-score": 0.5370370370370371,
+          "support": 143.0
+        },
+        "Lower": {
+          "precision": 0.5988372093023255,
+          "recall": 0.49282296650717705,
+          "f1-score": 0.5406824146981627,
+          "support": 209.0
+        },
+        "accuracy": 0.48,
+        "macro avg": {
+          "precision": 0.4850449034980791,
+          "recall": 0.49165064954538645,
+          "f1-score": 0.4841343320129991,
+          "support": 550.0
+        },
+        "weighted avg": {
+          "precision": 0.48775894162143046,
+          "recall": 0.48,
+          "f1-score": 0.4799750231642986,
+          "support": 550.0
+        }
+      }
+    },
+    "Random Forest": {
+      "accuracy": 0.5654545454545454,
+      "precision_macro": 0.5636735181327212,
+      "recall_macro": 0.5667607246554615,
+      "f1_macro": 0.5649041849623244,
+      "cv_f1_macro_mean": 0.5409980606500582,
+      "cv_f1_macro_std": 0.012714641934850267,
+      "classification_report": {
+        "Elevated": {
+          "precision": 0.45161290322580644,
+          "recall": 0.42424242424242425,
+          "f1-score": 0.4375,
+          "support": 198.0
+        },
+        "Higher": {
+          "precision": 0.6013986013986014,
+          "recall": 0.6013986013986014,
+          "f1-score": 0.6013986013986014,
+          "support": 143.0
+        },
+        "Lower": {
+          "precision": 0.6380090497737556,
+          "recall": 0.6746411483253588,
+          "f1-score": 0.6558139534883721,
+          "support": 209.0
+        },
+        "accuracy": 0.5654545454545454,
+        "macro avg": {
+          "precision": 0.5636735181327212,
+          "recall": 0.5667607246554615,
+          "f1-score": 0.5649041849623244,
+          "support": 550.0
+        },
+        "weighted avg": {
+          "precision": 0.5613877204389538,
+          "recall": 0.5654545454545454,
+          "f1-score": 0.5630729386892178,
+          "support": 550.0
+        }
+      }
+    }
+  },
+  "confusion_matrix": {
+    "labels": [
+      "Elevated",
+      "Higher",
+      "Lower"
+    ],
+    "matrix": [
+      [
+        79,
+        57,
+        62
+      ],
+      [
+        32,
+        104,
+        7
+      ],
+      [
+        52,
+        9,
+        148
+      ]
+    ]
+  }
+}

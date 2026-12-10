@@ -1,0 +1,54 @@
+[
+  {
+    "feature": "categories__anxiety_frequency_Never",
+    "importance": 0.46843852347873266
+  },
+  {
+    "feature": "numbers__academic_stress_1_to_5",
+    "importance": 0.44391966703565816
+  },
+  {
+    "feature": "numbers__sleep_hours_per_night",
+    "importance": 0.41407249092685555
+  },
+  {
+    "feature": "numbers__self_rated_mood_1_to_10",
+    "importance": 0.4006888605390884
+  },
+  {
+    "feature": "numbers__family_support_1_to_5",
+    "importance": 0.324430247608349
+  },
+  {
+    "feature": "categories__anxiety_frequency_Often",
+    "importance": 0.2994420804338816
+  },
+  {
+    "feature": "numbers__friend_support_1_to_5",
+    "importance": 0.2173479762118403
+  },
+  {
+    "feature": "numbers__physical_activity_hours_per_week",
+    "importance": 0.190044534449343
+  },
+  {
+    "feature": "numbers__screen_time_hours_per_day",
+    "importance": 0.1848538188243157
+  },
+  {
+    "feature": "categories__anxiety_frequency_Sometimes",
+    "importance": 0.12273541714146574
+  },
+  {
+    "feature": "categories__anxiety_frequency_Rarely",
+    "importance": 0.07267517225643168
+  },
+  {
+    "feature": "numbers__sleep_quality_1_to_5",
+    "importance": 0.015500042126436858
+  },
+  {
+    "feature": "numbers__age",
+    "importance": 0.015274865491874477
+  }
+]

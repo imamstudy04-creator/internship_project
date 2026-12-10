@@ -1,0 +1,2 @@
+/* Small defensive LocalStorage wrapper. User-entered records never leave this browser. */
+window.Store={get(key,fallback=[]){try{const value=localStorage.getItem('mindnest:'+key);return value===null?fallback:JSON.parse(value)}catch{return fallback}},save(key,value){try{localStorage.setItem('mindnest:'+key,JSON.stringify(value));return true}catch{return false}},clear(){Object.keys(localStorage).filter(k=>k.startsWith('mindnest:')).forEach(k=>localStorage.removeItem(k))},id(){return crypto.randomUUID?crypto.randomUUID():String(Date.now())+Math.random()}};

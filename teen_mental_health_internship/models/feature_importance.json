@@ -1,0 +1,82 @@
+[
+  {
+    "feature": "categorical__sadness_frequency_Often",
+    "importance": 0.8058402709065969
+  },
+  {
+    "feature": "numeric__academic_stress_1_to_5",
+    "importance": 0.7867005715119882
+  },
+  {
+    "feature": "categorical__anxiety_frequency_Never",
+    "importance": 0.7500431557572628
+  },
+  {
+    "feature": "numeric__sleep_hours_per_night",
+    "importance": 0.727728198842421
+  },
+  {
+    "feature": "numeric__self_rated_mood_1_to_10",
+    "importance": 0.7272766853586514
+  },
+  {
+    "feature": "categorical__sadness_frequency_Never",
+    "importance": 0.657583016398028
+  },
+  {
+    "feature": "numeric__family_support_1_to_5",
+    "importance": 0.5856285949886556
+  },
+  {
+    "feature": "categorical__anxiety_frequency_Often",
+    "importance": 0.5764947664979498
+  },
+  {
+    "feature": "numeric__school_satisfaction_1_to_5",
+    "importance": 0.5571192813362288
+  },
+  {
+    "feature": "categorical__exam_pressure_High",
+    "importance": 0.4906089205711793
+  },
+  {
+    "feature": "categorical__loneliness_frequency_Often",
+    "importance": 0.46776308740222056
+  },
+  {
+    "feature": "categorical__exam_pressure_Low",
+    "importance": 0.46268789521610865
+  },
+  {
+    "feature": "categorical__bullying_experience_Yes",
+    "importance": 0.453127217929893
+  },
+  {
+    "feature": "categorical__financial_stress_High",
+    "importance": 0.45190438808335515
+  },
+  {
+    "feature": "categorical__social_isolation_frequency_Often",
+    "importance": 0.44988207198322955
+  },
+  {
+    "feature": "categorical__loneliness_frequency_Never",
+    "importance": 0.4386087157153715
+  },
+  {
+    "feature": "numeric__friend_support_1_to_5",
+    "importance": 0.4289473891248283
+  },
+  {
+    "feature": "numeric__emotional_regulation_1_to_5",
+    "importance": 0.42049917739429105
+  },
+  {
+    "feature": "categorical__financial_stress_Low",
+    "importance": 0.4100185827995338
+  },
+  {
+    "feature": "categorical__social_isolation_frequency_Never",
+    "importance": 0.40854757203551006
+  }
+]

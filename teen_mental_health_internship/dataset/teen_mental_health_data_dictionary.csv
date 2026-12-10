@@ -1,0 +1,39 @@
+attribute,description,data_type,valid_values_or_range,notes
+record_id,Unique synthetic record identifier,String,TMH00001 onward,Identifier only; exclude from model features.
+age,Respondent age in years,Integer,13–19,Synthetic adolescent age range.
+gender,Optional self-described gender category,Categorical,Female; Male; Other; Prefer_not_to_say,Sensitive; assess fairness and consider excluding from model.
+education_level,School grade category,Categorical,Grade_8 to Grade_12,Derived from age for synthetic demonstration.
+location_type,Broad residential setting,Categorical,Urban; Rural; Semi_urban,Synthetic broad category; no precise location.
+sleep_hours_per_night,Average sleep duration per night,Float,3.0–12.0 hours,Self-reported lifestyle variable.
+sleep_quality_1_to_5,Self-rated sleep quality,Integer,1–5; higher means better,Synthetic ordinal rating.
+screen_time_hours_per_day,Total daily screen time,Float,0.5–14.0 hours,Self-reported estimate.
+social_media_hours_per_day,Daily social media time,Float,0.1–12.0 hours,Subset-style estimate of screen time.
+physical_activity_hours_per_week,Weekly physical activity,Float,0–16 hours,Self-reported estimate.
+diet_quality,Self-rated diet quality,Categorical,Poor; Average; Good,Not a nutritional assessment.
+daily_routine,Regularity of daily routine,Categorical,Regular; Irregular,Self-reported.
+academic_stress_1_to_5,Academic stress rating,Integer,1–5; higher means more stress,Self-reported indicator.
+exam_pressure,Perceived examination pressure,Categorical,Low; Medium; High,Self-reported.
+study_hours_per_day,Average daily study hours,Float,0–10 hours,Self-reported estimate.
+academic_performance,Broad self-reported academic performance,Categorical,Below_Average; Average; Good,Not verified school records.
+school_satisfaction_1_to_5,Satisfaction with school experience,Integer,1–5; higher means more satisfied,Self-reported.
+family_support_1_to_5,Perceived family support,Integer,1–5; higher means more support,Self-reported.
+friend_support_1_to_5,Perceived friend support,Integer,1–5; higher means more support,Self-reported.
+social_isolation_frequency,Frequency of feeling socially isolated,Categorical,Never; Sometimes; Often,Non-clinical self-report.
+bullying_experience,Self-reported bullying experience,Categorical,No; Yes; Prefer_not_to_say,Sensitive; handle carefully.
+relationship_stress_1_to_5,Perceived relationship stress,Integer,1–5; higher means more stress,Non-clinical self-report.
+sadness_frequency,Frequency of sadness in a survey-style question,Categorical,Never; Rarely; Sometimes; Often,Not a diagnosis.
+anxiety_frequency,Frequency of anxious feelings in a survey-style question,Categorical,Never; Rarely; Sometimes; Often,Not a diagnosis.
+self_rated_mood_1_to_10,Self-rated overall mood,Integer,1–10; higher means better mood,Subjective self-report.
+concentration_level_1_to_5,Self-rated concentration,Integer,1–5; higher means better concentration,Self-report.
+emotional_regulation_1_to_5,Self-rated ability to manage emotions,Integer,1–5; higher means better regulation,Self-report; not a clinical measure.
+loneliness_frequency,Frequency of feeling lonely,Categorical,Never; Rarely; Sometimes; Often,Non-clinical self-report.
+cyberbullying_experience,Self-reported cyberbullying experience,Categorical,No; Yes; Prefer_not_to_say,Sensitive; handle carefully.
+online_pressure_1_to_5,Perceived pressure from online activity,Integer,1–5; higher means more pressure,Self-reported.
+financial_stress,Perceived financial stress in household context,Categorical,Low; Medium; High,Sensitive contextual variable; consider excluding.
+major_life_change,Whether a major life change was experienced recently,Categorical,No; Yes; Prefer_not_to_say,Sensitive; avoid asking for details.
+weekend_sleep_difference_hours,Difference between weekend and weekday sleep duration,Float,0–4 hours,Synthetic self-report.
+daily_outdoor_hours,Estimated daily time spent outdoors,Float,0–6 hours,Self-reported estimate.
+water_glasses_per_day,Estimated glasses of water per day,Integer,0–12,Lifestyle estimate; not a clinical measure.
+relaxation_frequency,Frequency of relaxation activities,Categorical,Never; 1_2_times_week; 3_5_times_week; Daily,Can inform optional habit suggestions.
+help_seeking_comfort_1_to_5,Comfort level with seeking help from a trusted person,Integer,1–5; higher means more comfortable,Use only to offer supportive resources.
+wellness_risk_category,Synthetic survey-pattern category for ML demonstration,Categorical,Lower; Elevated; Higher,Artificially derived demonstration target; NOT a clinical diagnosis or validated risk label.
